@@ -1,0 +1,19 @@
+#include<iostream>
+using namespace std;
+
+int main(){
+int lenghth,width,height,area,volume;
+cout<<"Enter The Lenghth: ";
+cin>>lenghth;
+cout<<"Enter The Width: ";
+cin>>width;
+cout<<"Enter The Height: ";
+cin>>height;
+area=lenghth*width;
+volume=lenghth*width*height;
+cout<<"The Area Of Floor Is: "<<area<<endl;
+cout<<"The Volume Of Room Is: "<<volume<<endl;
+
+
+    return 0;
+}
